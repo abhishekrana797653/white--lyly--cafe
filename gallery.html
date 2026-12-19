@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — White Lily Café | Bhubaneswar</title>
+  <meta
+    name="description"
+    content="Explore moments inside White Lily Café in Bhubaneswar: sunlit interiors, specialty coffee craft, fresh pastries, and quiet mornings."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="White Lily Home">
+        <svg class="brand-logo__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 27V13" />
+          <path d="M16 14C16 8.5 19.5 5 24 6C24 11 20.5 14 16 14Z" />
+          <path d="M16 14C16 8.5 12.5 5 8 6C8 11 11.5 14 16 14Z" />
+          <path d="M16 14C13.5 9.5 14 4.5 16 3C18 4.5 18.5 9.5 16 14Z" />
+          <path d="M16 22C13.2 21.8 11 19.8 10.5 17.5C13 17.5 15 19.3 16 22Z" />
+          <path d="M16 22C18.8 21.8 21 19.8 21.5 17.5C19 17.5 17 19.3 16 22Z" />
+        </svg>
+        <span class="brand-logo__text">White Lily</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="story.html" class="nav-link">Our Story</a></li>
+          <li><a href="index.html#menu" class="nav-link">Menu</a></li>
+          <li><a href="gallery.html" class="nav-link is-active" aria-current="page">Gallery</a></li>
+          <li><a href="index.html#visit" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="index.html#visit" class="btn btn--primary btn--sm">Visit Us</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-navigation"
+      >
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-navigation" class="nav-mobile" aria-hidden="true">
+    <nav class="nav-mobile__links" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-mobile__link">Home</a>
+      <a href="story.html" class="nav-mobile__link">Our Story</a>
+      <a href="index.html#menu" class="nav-mobile__link">Menu</a>
+      <a href="gallery.html" class="nav-mobile__link is-active" aria-current="page">Gallery</a>
+      <a href="index.html#visit" class="nav-mobile__link">Contact</a>
+    </nav>
+    <div class="nav-mobile__meta">
+      <a href="index.html#visit" class="btn btn--primary">Visit Us</a>
+      <p class="nav-mobile__info">
+        24, Forest Avenue, Bhubaneswar · Daily 9:00 AM – 10:00 PM
+      </p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- A. Hero -->
+    <section class="hero hero--subpage" aria-label="White Lily Gallery Hero">
+      <div class="hero__media">
+        <img
+          src="images/indoor-seating.jpg"
+          alt="Sunlit seating corner at White Lily Café"
+          class="hero__img"
+          width="1600"
+          height="1000"
+        />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content">
+        <span class="hero__eyebrow">Visual Journal</span>
+        <h1 class="hero__title">Little Moments, Beautifully Captured.</h1>
+        <p class="hero__subtitle">A glimpse into life at White Lily.</p>
+      </div>
+    </section>
+
+    <!-- B. Gallery Grid -->
+    <section id="gallery-showcase" class="section">
+      <div class="container">
+        <div class="gallery-toolbar reveal">
+          <div class="filter-bar" role="group" aria-label="Filter gallery by category">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" data-filter="interiors" aria-pressed="false">Interiors</button>
+            <button type="button" class="filter-pill" data-filter="coffee" aria-pressed="false">Coffee</button>
+            <button type="button" class="filter-pill" data-filter="food" aria-pressed="false">Food &amp; Desserts</button>
+            <button type="button" class="filter-pill" data-filter="moments" aria-pressed="false">Moments</button>
+          </div>
+          <p id="gallery-visible-count" class="gallery-count" aria-live="polite">Showing 18 moments</p>
+        </div>
+
+        <div class="masonry-grid">
+          <figure class="gallery-item reveal" data-category="interiors" data-title="Café Exterior on Forest Avenue">
+            <button type="button" class="gallery-item__btn" aria-label="View Café Exterior on Forest Avenue in lightbox">
+              <img src="images/cafe-exterior.jpg" alt="White Lily Café exterior with sage green wooden doorway and planters in morning sun" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Interiors</span>
+                <span class="gallery-item__title">Café Exterior</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="coffee" data-title="Barista Preparing Espresso">
+            <button type="button" class="gallery-item__btn" aria-label="View Barista Preparing Espresso in lightbox">
+              <img src="images/barista-preparing.jpg" alt="Artisan barista pouring steamed milk into a matte ivory ceramic cup" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Coffee</span>
+                <span class="gallery-item__title">Barista Preparing Coffee</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="food" data-title="Freshly Baked Butter Croissants">
+            <button type="button" class="gallery-item__btn" aria-label="View Freshly Baked Butter Croissants in lightbox">
+              <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=900&q=80" alt="Golden flaky freshly baked butter croissant on stoneware" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Food &amp; Desserts</span>
+                <span class="gallery-item__title">Fresh Croissants</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="moments" data-title="Aesthetic Table Setup">
+            <button type="button" class="gallery-item__btn" aria-label="View Aesthetic Table Setup in lightbox">
+              <img src="images/aesthetic-table.jpg" alt="Aesthetic oak café table setup with ceramic coffee, pastry, linen, and white lily stem" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Moments</span>
+                <span class="gallery-item__title">Aesthetic Table Setup</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="interiors" data-title="Beautiful Indoor Seating">
+            <button type="button" class="gallery-item__btn" aria-label="View Beautiful Indoor Seating in lightbox">
+              <img src="images/indoor-seating.jpg" alt="Minimalist sunlit indoor seating with oak tables and woven chairs" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Interiors</span>
+                <span class="gallery-item__title">Beautiful Indoor Seating</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="coffee" data-title="Signature White Lily Latte">
+            <button type="button" class="gallery-item__btn" aria-label="View Signature White Lily Latte in lightbox">
+              <img src="images/latte-art.jpg" alt="Signature White Lily Latte served in an ivory stoneware cup beside a white lily" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Coffee</span>
+                <span class="gallery-item__title">Signature White Lily Latte</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="food" data-title="Blueberry Cheesecake">
+            <button type="button" class="gallery-item__btn" aria-label="View Blueberry Cheesecake in lightbox">
+              <img src="https://images.unsplash.com/photo-1567327613485-fbc7bf196198?auto=format&fit=crop&w=900&q=80" alt="Creamy baked Blueberry Cheesecake with glossy berry topping" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Food &amp; Desserts</span>
+                <span class="gallery-item__title">Cheesecake</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="moments" data-title="Coffee and Books">
+            <button type="button" class="gallery-item__btn" aria-label="View Coffee and Books in lightbox">
+              <img src="images/coffee-and-books.jpg" alt="Warm ceramic cup of coffee beside an open book on an oak table" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Moments</span>
+                <span class="gallery-item__title">Coffee and Books</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="coffee" data-title="Morning Latte Art">
+            <button type="button" class="gallery-item__btn" aria-label="View Morning Latte Art in lightbox">
+              <img src="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=900&q=80" alt="Overhead shot of crisp rosetta latte art in matte ceramic cup" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Coffee</span>
+                <span class="gallery-item__title">Latte Art</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="interiors" data-title="Cozy Corner Seating">
+            <button type="button" class="gallery-item__btn" aria-label="View Cozy Corner Seating in lightbox">
+              <img src="images/cozy-corner-seating.jpg" alt="Cozy sunlit corner seating with linen armchair and small oak side table" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Interiors</span>
+                <span class="gallery-item__title">Cozy Corner Seating</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="food" data-title="Morning Buttermilk Pancakes">
+            <button type="button" class="gallery-item__btn" aria-label="View Morning Buttermilk Pancakes in lightbox">
+              <img src="https://images.unsplash.com/photo-1554520735-0a6b8b6ce8b7?auto=format&fit=crop&w=900&q=80" alt="Stack of golden pancakes with butter and warm maple syrup" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Food &amp; Desserts</span>
+                <span class="gallery-item__title">Pancakes</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="moments" data-title="Guests Enjoying Coffee">
+            <button type="button" class="gallery-item__btn" aria-label="View Guests Enjoying Coffee in lightbox">
+              <img src="images/customers-coffee.jpg" alt="Friends enjoying warm coffee and conversation at sunlit table" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Moments</span>
+                <span class="gallery-item__title">Customers Enjoying Coffee</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="coffee" data-title="Artisan Coffee Preparation">
+            <button type="button" class="gallery-item__btn" aria-label="View Artisan Coffee Preparation in lightbox">
+              <img src="images/coffee-preparation.jpg" alt="Golden espresso crema extracting into ceramic cup" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Coffee</span>
+                <span class="gallery-item__title">Coffee Preparation</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="food" data-title="Artisanal Dessert Counter">
+            <button type="button" class="gallery-item__btn" aria-label="View Artisanal Dessert Counter in lightbox">
+              <img src="images/dessert-counter.jpg" alt="Boutique glass pastry display counter filled with freshly baked cakes and croissants" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Food &amp; Desserts</span>
+                <span class="gallery-item__title">Dessert Counter</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="interiors" data-title="Evening Café Atmosphere">
+            <button type="button" class="gallery-item__btn" aria-label="View Evening Café Atmosphere in lightbox">
+              <img src="https://images.unsplash.com/photo-1768400777008-148b0aae6346?auto=format&fit=crop&w=900&q=80" alt="Warm evening atmosphere inside White Lily Café with soft amber lighting" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Interiors</span>
+                <span class="gallery-item__title">Evening Café Atmosphere</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="coffee" data-title="Ceremonial Matcha Craft">
+            <button type="button" class="gallery-item__btn" aria-label="View Ceremonial Matcha Craft in lightbox">
+              <img src="https://images.unsplash.com/photo-1774674534665-9c8b197595a8?auto=format&fit=crop&w=900&q=80" alt="Vibrant ceremonial Uji Matcha Latte in handmade ivory cup" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Coffee</span>
+                <span class="gallery-item__title">Matcha &amp; Tea Bar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="food" data-title="Artisan Avocado Toast">
+            <button type="button" class="gallery-item__btn" aria-label="View Artisan Avocado Toast in lightbox">
+              <img src="https://images.unsplash.com/photo-1580641825459-2293b0e9ad72?auto=format&fit=crop&w=900&q=80" alt="Sourdough avocado toast topped with toasted seeds" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Food &amp; Desserts</span>
+                <span class="gallery-item__title">Sourdough Brunch</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal" data-category="interiors" data-title="Morning Light Across White Lily">
+            <button type="button" class="gallery-item__btn" aria-label="View Morning Light Across White Lily in lightbox">
+              <img src="images/hero-cafe-interior.jpg" alt="Wide view of White Lily Café bathed in morning daylight" class="gallery-item__img" loading="lazy" />
+              <span class="gallery-item__overlay">
+                <span class="gallery-item__category">Interiors</span>
+                <span class="gallery-item__title">The Main Sanctuary</span>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Closing CTA -->
+    <section class="closing-cta">
+      <div class="closing-cta__inner reveal">
+        <span class="eyebrow">24, Forest Avenue · Bhubaneswar</span>
+        <h2 class="section-heading">Some Moments Are Better Shared.</h2>
+        <p class="section-lead">
+          Visit us and create a few of your own.
+        </p>
+        <a href="index.html#visit" class="btn btn--primary">Find Our Café</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div
+    id="gallery-lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    aria-hidden="true"
+  >
+    <button type="button" class="lightbox__close" aria-label="Close image preview">✕</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous image">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+
+    <div class="lightbox__dialog">
+      <div class="lightbox__image-wrap">
+        <img id="lightbox-img" src="" alt="" class="lightbox__img" />
+      </div>
+      <div class="lightbox__meta">
+        <p id="lightbox-caption" class="lightbox__caption"></p>
+        <span id="lightbox-counter" class="lightbox__counter"></span>
+      </div>
+    </div>
+
+    <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next image">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18l6-6-6-6" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">
+            <svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 27V13" />
+              <path d="M16 14C16 8.5 19.5 5 24 6C24 11 20.5 14 16 14Z" />
+              <path d="M16 14C16 8.5 12.5 5 8 6C8 11 11.5 14 16 14Z" />
+              <path d="M16 14C13.5 9.5 14 4.5 16 3C18 4.5 18.5 9.5 16 14Z" />
+            </svg>
+            <span class="footer-brand__name">WHITE LILY</span>
+          </a>
+          <p class="footer-tagline">“A little escape from the ordinary.”</p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="index.html#menu">Menu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Visit Us</h3>
+          <ul class="footer-links">
+            <li>24, Forest Avenue, Bhubaneswar, Odisha, India</li>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@whitelilycafe.in">hello@whitelilycafe.in</a></li>
+            <li>9:00 AM – 10:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Follow Us</h3>
+          <ul class="footer-links">
+            <li><a href="https://instagram.com/whitelily.cafe" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 White Lily Café. All Rights Reserved.</p>
+        <p class="footer-love">Made with love in Bhubaneswar.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
